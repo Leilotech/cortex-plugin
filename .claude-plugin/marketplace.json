@@ -1,0 +1,16 @@
+{
+  "name": "leilotech",
+  "owner": {
+    "name": "Leilotech"
+  },
+  "metadata": {
+    "description": "Plugins da Leilotech para o Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "cortex",
+      "source": "./plugins/cortex",
+      "description": "Comandos prontos do Cortex com nome curto (/cortex:conferir-leilao e os demais) e a skill cortex, para as plataformas de leilão da Leilotech. As ferramentas vêm do app Cortex."
+    }
+  ]
+}

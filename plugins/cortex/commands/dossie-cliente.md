@@ -1,0 +1,21 @@
+---
+description: "Cadastro, pendências, habilitações, lances, arrematações e mensagens recebidas de um cliente."
+argument-hint: "<cliente>"
+disable-model-invocation: true
+---
+
+<!-- Gerado do comando pronto dossie_cliente do app Cortex. Uma versão nova do plugin substitui este arquivo; mudanças feitas aqui se perdem. -->
+
+Rode o comando pronto **Dossiê do cliente** (`dossie_cliente`) do Cortex com as ferramentas do servidor MCP `cortex` (no Claude Code, `mcp__cortex__*`), do app Cortex neste computador. Se nenhuma ferramenta do `cortex` aparecer, diga ao usuário para abrir o app Cortex e conectar a plataforma, e pare.
+
+O que veio depois do comando: $ARGUMENTS
+
+Leia como:
+
+- `{cliente}` (Cliente), obrigatório: CPF, CNPJ, e-mail, telefone, nome ou id.
+
+Se faltar um argumento obrigatório, pergunte antes de começar.
+
+## Pedido
+
+Monte o dossiê do cliente {cliente}. Ache-o com user_search (documento, e-mail ou telefone só inteiros; ou o nome) e user_get. Traga o cadastro, a situação, as verificações, as pendências abertas e as contagens de habilitações, lances e arrematações; as habilitações (qualification_search com user_id), os lances dos últimos 31 dias (bid_search com user_id) e as mensagens recebidas (message_search com user_id). Pede a responsabilidade Cadastros; asteriscos vêm dos departamentos do usuário: diga isso em vez de adivinhar.
