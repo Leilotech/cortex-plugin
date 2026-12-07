@@ -6,9 +6,12 @@ O repositório é público porque só traz o texto dos comandos e a skill: nenhu
 
 ## Antes de instalar
 
-O plugin não traz o servidor MCP. As ferramentas vêm do **app Cortex** neste computador, com o nome `cortex`: no Cortex, em Ajustes › Agentes de IA, conecte o Claude Code.
+O plugin não traz o servidor MCP. As ferramentas vêm de um destes, com o nome `cortex`:
 
-Sem o app conectado, o comando avisa e para.
+- **App Cortex** neste computador: em Ajustes › Agentes de IA, conecte o Claude Code.
+- **Conector remoto** da plataforma, sem o app: `claude mcp add --transport http cortex https://<domínio da plataforma>/mcp` e entre com o login da plataforma pelo `/mcp`. O passo a passo fica no painel, em APIs › Conector remoto.
+
+Sem nenhum dos dois, o comando avisa e para.
 
 ## Instalar
 
@@ -29,7 +32,7 @@ claude plugin marketplace add Leilotech/cortex-plugin
 claude plugin install cortex@leilotech
 ```
 
-Os comandos aparecem como `/cortex:<nome>`. Os que alteram dados (`/cortex:cadastrar-processo` e `/cortex:lotear`) pedem a sua aprovação na janela do Cortex.
+Os comandos aparecem como `/cortex:<nome>`. Os que alteram dados (`/cortex:cadastrar-processo` e `/cortex:lotear`) pedem a sua aprovação na janela do Cortex ou, pelo conector remoto, no formulário de confirmação da conversa.
 
 ## Numa organização
 

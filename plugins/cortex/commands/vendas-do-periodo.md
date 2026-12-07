@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 <!-- Gerado do comando pronto vendas_do_periodo do app Cortex. Uma versão nova do plugin substitui este arquivo; mudanças feitas aqui se perdem. -->
 
-Rode o comando pronto **Vendas do período** (`vendas_do_periodo`) do Cortex com as ferramentas do servidor MCP `cortex` (no Claude Code, `mcp__cortex__*`), do app Cortex neste computador. Se nenhuma ferramenta do `cortex` aparecer, diga ao usuário para abrir o app Cortex e conectar a plataforma, e pare.
+Rode o comando pronto **Vendas do período** (`vendas_do_periodo`) do Cortex com as ferramentas do servidor MCP `cortex` (no Claude Code, `mcp__cortex__*`): o app Cortex neste computador ou o conector remoto da plataforma, o que estiver conectado. Se nenhuma ferramenta do `cortex` aparecer, diga ao usuário para abrir o app Cortex e conectar a plataforma, ou para adicionar o conector remoto, e pare.
 
 O que veio depois do comando: $ARGUMENTS
 

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 <!-- Gerado do comando pronto cobrancas_em_aberto do app Cortex. Uma versão nova do plugin substitui este arquivo; mudanças feitas aqui se perdem. -->
 
-Rode o comando pronto **Cobranças em aberto** (`cobrancas_em_aberto`) do Cortex com as ferramentas do servidor MCP `cortex` (no Claude Code, `mcp__cortex__*`), do app Cortex neste computador. Se nenhuma ferramenta do `cortex` aparecer, diga ao usuário para abrir o app Cortex e conectar a plataforma, e pare.
+Rode o comando pronto **Cobranças em aberto** (`cobrancas_em_aberto`) do Cortex com as ferramentas do servidor MCP `cortex` (no Claude Code, `mcp__cortex__*`): o app Cortex neste computador ou o conector remoto da plataforma, o que estiver conectado. Se nenhuma ferramenta do `cortex` aparecer, diga ao usuário para abrir o app Cortex e conectar a plataforma, ou para adicionar o conector remoto, e pare.
 
 O que veio depois do comando: $ARGUMENTS
 
