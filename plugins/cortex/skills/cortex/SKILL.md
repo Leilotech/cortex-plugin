@@ -61,11 +61,11 @@ O Cortex traz pedidos já escritos para as tarefas mais comuns. No Claude Code a
 
 "Gere os livros do leiloeiro para a Junta", "o talão de notas de 2026" e pedidos parecidos seguem o roteiro de `livros_da_junta`, sem alterar nada:
 
-- Ache o cadastro com `auctioneer_search` (nome ou matrícula) e confirme com `auctioneer_get`.
+- Ache o cadastro com `auctioneer_search` (nome ou matrícula) e confirme com `auctioneer_get`. Se a pessoa tem mais de uma matrícula, pergunte quais entram: vão juntas em `auctioneer_ids` (até 10), num só livro, como no painel.
 - Peça cada livro com `auctioneer_book`: `diario`, `conta_corrente` ou `talao`, com `from` e `to` (exclusivo, o dia seguinte ao último). É o mesmo arquivo do painel. No app, `folder` guarda numa pasta dentro da pasta de exportação, e `extract` abre o talão com uma pasta por mês e o `indice.xlsx`; no conector remoto cada livro volta como link de 1 hora.
 - Um livro `na_fila` ou `gerando` ainda não ficou pronto: chame `auctioneer_book` de novo com o `id` e, no app, o mesmo `folder` e, no talão, `extract`. `vazio` é o talão sem nota no período. Nos livros em PDF, `extract` é ignorado.
 - As cópias das notas vêm só do talão, nunca de `document_download` nota a nota: as de lote ou leilão excluído não baixam por ele.
-- Resuma com `invoice_search` (notas emitidas e canceladas no período, com o motivo e os totais) e liste onde ficou cada arquivo, com os ids.
+- Resuma com `invoice_search` (notas emitidas e canceladas no período, com o motivo e os totais; com `auctioneer_ids`, por matrícula, pelo `auction.auctioneer_id`, porque cada matrícula numera as próprias notas) e liste onde ficou cada arquivo, com os ids.
 - Avise: o filtro é o cadastro do leiloeiro, não a UF do leilão; o valor líquido é igual ao de venda, porque a plataforma não registra despesas do comitente; nota sem documento ou com o arquivo ausente aparece no `indice.xlsx` do talão.
 
 ## Cortex e Brain juntos
