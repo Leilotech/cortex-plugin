@@ -1,6 +1,6 @@
 {
   "name": "cortex",
-  "version": "0.13.0",
+  "version": "0.17.0",
   "description": "Comandos prontos e a skill do Cortex para as plataformas de leilão da Leilotech. As ferramentas vêm do servidor MCP cortex, do app Cortex ou do conector remoto da plataforma.",
   "author": {
     "name": "Leilotech"
